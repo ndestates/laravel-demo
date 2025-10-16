@@ -9,7 +9,7 @@
         "php": "^8.2",
         "laravel/framework": "^12.0",
         "laravel/tinker": "^2.10.1",
-        "ndestates/laravel-model-schema-checker": "2.0.2"
+        "ndestates/laravel-model-schema-checker": "2.0.6"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
