@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "153dc0d3fb02e512e8a3d4b87a73e4c2",
+    "content-hash": "b2128e88cf942c4457b9fa10359e92d2",
     "packages": [
         {
             "name": "brick/math",
@@ -2114,16 +2114,16 @@
         },
         {
             "name": "ndestates/laravel-model-schema-checker",
-            "version": "v1.0.5",
+            "version": "v2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ndestates/laravel-model-schema-checker.git",
-                "reference": "b2d1f014f7a8721b75b3f2bf591a27b77ed8071f"
+                "reference": "9bb98e6a7d366f6e8ca3ff10b5a86938b6f1ca0b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ndestates/laravel-model-schema-checker/zipball/b2d1f014f7a8721b75b3f2bf591a27b77ed8071f",
-                "reference": "b2d1f014f7a8721b75b3f2bf591a27b77ed8071f",
+                "url": "https://api.github.com/repos/ndestates/laravel-model-schema-checker/zipball/9bb98e6a7d366f6e8ca3ff10b5a86938b6f1ca0b",
+                "reference": "9bb98e6a7d366f6e8ca3ff10b5a86938b6f1ca0b",
                 "shasum": ""
             },
             "require": {
@@ -2162,12 +2162,12 @@
                     "email": "support@ndestates.com"
                 }
             ],
-            "description": "A comprehensive Laravel tool for validating model fillable properties against database schema and checking Filament relationship integrity",
+            "description": "A comprehensive Laravel application validator for security, performance, relationships, migrations, and code quality",
             "support": {
                 "issues": "https://github.com/ndestates/laravel-model-schema-checker/issues",
-                "source": "https://github.com/ndestates/laravel-model-schema-checker/tree/v1.0.5"
+                "source": "https://github.com/ndestates/laravel-model-schema-checker/tree/v2.0.2"
             },
-            "time": "2025-10-15T08:30:12+00:00"
+            "time": "2025-10-16T08:51:20+00:00"
         },
         {
             "name": "nesbot/carbon",

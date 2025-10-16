@@ -11,21 +11,25 @@
  *   php check.php --backup           # Create database backup recommendations
  */
 
+require_once __DIR__ . '/vendor/autoload.php';
+
 // Function to bootstrap Laravel - detects Laravel project automatically
 function bootstrapLaravel() {
     // When installed in a Laravel project, bootstrap from project root
     $projectBootstrap = getcwd() . '/bootstrap/app.php';
     if (file_exists($projectBootstrap)) {
-        $app = require_once $projectBootstrap;
-        $app->make('Illuminate\Contracts\Console\Kernel')->bootstrap();
+        $app = require $projectBootstrap;
+        $kernel = $app->make('Illuminate\Contracts\Console\Kernel');
+        $kernel->bootstrap();
         return $app;
     }
 
     // Fallback: check package directory (for development)
     $packageBootstrap = __DIR__ . '/../bootstrap/app.php';
     if (file_exists($packageBootstrap)) {
-        $app = require_once $packageBootstrap;
-        $app->make('Illuminate\Contracts\Console\Kernel')->bootstrap();
+        $app = require $packageBootstrap;
+        $kernel = $app->make('Illuminate\Contracts\Console\Kernel');
+        $kernel->bootstrap();
         return $app;
     }
 
